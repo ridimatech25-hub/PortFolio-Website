@@ -50,7 +50,20 @@ main hr{
 }
 .leftSection{
     font-size: 3rem;
-    margin: 65px 0;
+}
+.leftSection .btn{
+    padding: 12px;
+    background: #1e2167;
+    color: white;
+    border-radius: 6px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.leftSection .buttons{
+    padding: 50px 0;
+}
+.leftSection .btn:hover{
+    background-color: rgb(59, 59, 243);
 }
 .rightSection img{
     width: 80%;
@@ -81,7 +94,7 @@ main hr{
 }
 .two .vertical{
     width: 1px;
-    height: 93px;
+    height: 80px;
     background-color: white;
     margin: 0 90px;
 }
@@ -100,7 +113,31 @@ main hr{
     position: relative;
     top: 85px;
     width: 150px;
-    color:gray;
+    color:rgb(250, 212, 212);
     font-size:9px;
+}
+footer{
+    background-color:#0d0a44;
+}
+.footer{
+    display: flex;
+    padding: 23px 122px;
+    margin:auto;
+    justify-content: space-evenly;
+}
+.footer ul{
+    list-style: none;
+}
+.footer ul li{
+    margin: 10px 0;
+}
+.footer > div{
+    width: 223px;
+}
+footer .footer-rights{
+    text-align: center;
+    color: gray;
+    padding: 12px 0;
+
 }
 
